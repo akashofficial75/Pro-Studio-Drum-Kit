@@ -1,0 +1,10 @@
+{
+  "name": "Pro Studio Drum Kit",
+  "description": "A highly professional virtual drum kit with realistic acoustic samples, zero-latency playback, multi-track mixer, visual analyzer, and recording capabilities. Designed for music production and live performance.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
