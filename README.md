@@ -1,20 +1,5 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+🥁 Virtual Drum Kit — A smooth and professional browser-based drum machine with realistic sounds, keyboard support, recording features, custom controls, and a premium studio-style interface. Built for rhythm practice, live jamming, and music lovers.
 
-# Run and deploy your AI Studio app
+✨ Developed by AkashProg
 
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/f726e677-622a-430c-bd8c-747d741ded86
-
-## Run Locally
-
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+🔗 Live Demo:   https://pro-drum.netlify.app/
